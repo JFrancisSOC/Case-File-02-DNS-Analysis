@@ -85,7 +85,7 @@ I captured fresh network traffic, generated a lookup for `youtube.com`, reviewed
 
 I opened Wireshark and reviewed the available interfaces before starting the investigation. The Wi-Fi activity graph showed live traffic, so I selected Wi-Fi as the correct capture interface.
 
-![01 Wireshark Wi-Fi Interface](01%20Wireshark%20Wi-Fi%20Interface.png)
+![01 Wireshark Wi-Fi Interface](01%20WireShark%20Wi-Fi%20Interface.png)
 
 ### Evidence 02 — DNS Capture Started
 
@@ -126,7 +126,7 @@ The lookup returned a non-authoritative answer from the local DNS server.
 
 My first attempt contained a typo: `nslookuo`. Command Prompt returned a not-recognized error. I corrected the command to `nslookup` and completed the lookup successfully.
 
-![04 YouTube DNS Lookup Results](04%20YouTube%20DNS%20Lookup%20Results.png)
+![04 YouTube DNS Lookup Results](04%20Youtube%20DNS%20Lookup%20Results.png)
 
 ### Evidence 05 — DNS Query Analysis
 
